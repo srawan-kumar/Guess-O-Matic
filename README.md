@@ -17,8 +17,28 @@ Guess-O-Matic is a number guessing game built in Java. The program randomly sele
 
 ## How to Run
 ```bash
-javac GuessingGame.java
-java GuessingGame
+javac NumGuessGame.java
+java NumGuessGame
 
 ## Output:
-<img width="481" height="327" alt="game" src="https://github.com/user-attachments/assets/56ec8422-51c1-448a-9cd3-a59a68a897cc" />
+Welcome to the NUMBER GUESSING GAME
+Enter your guess
+44
+Number is greater than your number
+Enter your guess
+45
+Number is greater than your number
+Enter your guess
+66
+Number is lesser than your number
+Enter your guess
+55
+Number is greater than your number
+Enter your guess
+56
+Number is greater than your number
+Enter your guess
+57
+CONGRATULATIONS ITS CORRECT
+you guessed the number in 6  attempts
+
